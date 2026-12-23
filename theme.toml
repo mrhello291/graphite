@@ -152,4 +152,7 @@ fix-icons = true
 "shell/Graphite" = "Borderless frosted cards on Yaru-dark: top bar, quick settings, calendar, overview, dialogs; slate accent"
 "apps/gtk-4.0" = "libadwaita apps: translucent chrome, the same titlebar controls everywhere"
 "apps/gtk-3.0" = "Drawn with Yaru-sage-dark, its sage accent recoloured to slate by gtk.css"
+"home/.local/share/themes/Yaru-sage-dark/gtk-4.0/gtk.css" = "GTK 4 apps without libadwaita, and Chrome's own colours: Ubuntu's Yaru with slate for its sage"
+"home/.local/share/themes/Yaru-sage-dark/gtk-4.0/gtk-dark.css" = "The same for apps that ask for a dark theme (goes with gtk.css)"
+"home/.local/share/themes/Yaru-sage-dark/gtk-4.0/gtk.gresource" = "Its ticks and slider handles (goes with gtk.css)"
 "icons/own" = "Graphite icons for the apps Colloid doesn't cover, and aliases for apps that reuse one"

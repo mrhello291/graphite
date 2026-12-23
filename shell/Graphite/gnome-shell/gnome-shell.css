@@ -10,7 +10,8 @@
    St only lets rules beat Yaru on equal specificity when they sit in the
    top-level stylesheet next to the @import.  Rules in a second imported
    file (the old aurora-overrides.css) silently lost to Yaru, so do not
-   split this file into @imports again.
+   split this file into @imports again.  (accent.css is one on purpose: its
+   rules only replace Yaru's own and have to lose to everything here.)
 
    Blur My Shell pauses in Power Saver mode, so every surface here must
    look finished without blur.  When BMS runs it adds .bms-popup-* classes
@@ -18,6 +19,7 @@
    ===================================================================== */
 
 @import url("/usr/share/gnome-shell/theme/Yaru-dark/gnome-shell.css");
+@import url("accent.css");      /* Yaru's accent-coloured rules in slate (dev/gen-shell-accent.py) */
 
 
 /* =====================================================================
