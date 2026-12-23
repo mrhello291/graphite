@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Graphite's colours must not depend on the system accent.
 #
-# Blur My Shell's transparent popup style colours some widgets with
+# Blur My Shell's dark popup style colours some widgets with
 # -st-accent-color, and its stylesheet outranks the shell theme. The
 # graphite-bms-accent extension puts slate back. This resolves those widgets with St (GNOME Shell's
 # CSS engine) under several system accents. The accent is set in a throwaway
@@ -17,7 +17,7 @@ bms="${BMS_DIR:-$HOME/.local/share/gnome-shell/extensions/blur-my-shell@aunetx}/
 accent_fix="$here/extensions/graphite-bms-accent@linux-themer/stylesheet.css"
 [ -f "$bms" ] || { echo "Blur My Shell's stylesheet not found: $bms (set BMS_DIR)"; exit 2; }
 
-ui="stage|#uiGroup.bms-popup-background-transparent"
+ui="stage|#uiGroup.bms-popup-background-dark"
 qs="$ui|.quick-settings"
 cal="$ui|.datemenu-popover|.calendar"
 chains=(

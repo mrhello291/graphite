@@ -1,6 +1,6 @@
 /* =====================================================================
    GRAPHITE SLATE FOR BLUR MY SHELL
-   With BMS's transparent popup style (style-popup = 0), its stylesheet
+   With BMS's dark popup style (style-popup = 1), its stylesheet
    paints checked quick toggles, today in the calendar and focus rings
    with -st-accent-color !important, and a few on-screen keyboard keys
    and the focused "today" with a fixed GNOME blue.  St ranks extension
@@ -18,106 +18,166 @@
 
 /* -- Quick toggles (the shell theme's values, section 3) -------------- */
 
-#uiGroup.bms-popup-background-transparent .quick-toggle:checked {
+#uiGroup.bms-popup-background-dark .quick-toggle:checked {
     color: #ffffff;
     background-color: #5d7186 !important;
 }
 
-#uiGroup.bms-popup-background-transparent .quick-toggle:checked:hover {
+#uiGroup.bms-popup-background-dark .quick-toggle:checked:hover {
     background-color: #697e93 !important;
 }
 
-#uiGroup.bms-popup-background-transparent .quick-toggle:checked:active {
+#uiGroup.bms-popup-background-dark .quick-toggle:checked:active {
     background-color: #536577 !important;
 }
 
-#uiGroup.bms-popup-background-transparent .quick-toggle:focus,
-#uiGroup.bms-popup-background-transparent .quick-toggle-has-menu .quick-toggle-menu-button:focus {
+#uiGroup.bms-popup-background-dark .quick-toggle:focus,
+#uiGroup.bms-popup-background-dark .quick-toggle-has-menu .quick-toggle-menu-button:focus {
     box-shadow: inset 0 0 0 1px rgba(168, 184, 202, 0.70) !important;
 }
 
 /* The arrow half of a split toggle: one shade deeper than its toggle. */
-#uiGroup.bms-popup-background-transparent .quick-toggle-has-menu .quick-toggle-menu-button:checked {
+#uiGroup.bms-popup-background-dark .quick-toggle-has-menu .quick-toggle-menu-button:checked {
     color: #ffffff;
     background-color: #526478 !important;
 }
 
-#uiGroup.bms-popup-background-transparent .quick-toggle-has-menu .quick-toggle-menu-button:checked:hover {
+#uiGroup.bms-popup-background-dark .quick-toggle-has-menu .quick-toggle-menu-button:checked:hover {
     background-color: #5d7085 !important;
 }
 
-#uiGroup.bms-popup-background-transparent .quick-toggle-has-menu .quick-toggle-menu-button:checked:active {
+#uiGroup.bms-popup-background-dark .quick-toggle-has-menu .quick-toggle-menu-button:checked:active {
     background-color: #48586a !important;
 }
 
-#uiGroup.bms-popup-background-transparent .quick-toggle-has-menu:checked .quick-toggle-separator {
+#uiGroup.bms-popup-background-dark .quick-toggle-has-menu:checked .quick-toggle-separator {
     background-color: rgba(255, 255, 255, 0.16);
 }
 
 /* -- Calendar: today (the shell theme's values, section 5) ------------ */
 
-#uiGroup.bms-popup-background-transparent .calendar .calendar-day.calendar-today,
-#uiGroup.bms-popup-background-transparent .calendar .calendar-day.calendar-today:selected,
-#uiGroup.bms-popup-background-transparent .calendar .calendar-day.calendar-today:checked,
-#uiGroup.bms-popup-background-transparent .calendar .calendar-day.calendar-today:focus {
+#uiGroup.bms-popup-background-dark .calendar .calendar-day.calendar-today,
+#uiGroup.bms-popup-background-dark .calendar .calendar-day.calendar-today:selected,
+#uiGroup.bms-popup-background-dark .calendar .calendar-day.calendar-today:checked,
+#uiGroup.bms-popup-background-dark .calendar .calendar-day.calendar-today:focus {
     color: #ffffff !important;
     background-color: #5d7186 !important;
 }
 
-#uiGroup.bms-popup-background-transparent .calendar .calendar-day.calendar-today:hover {
+#uiGroup.bms-popup-background-dark .calendar .calendar-day.calendar-today:hover {
     background-color: #697e93 !important;
 }
 
-#uiGroup.bms-popup-background-transparent .calendar .calendar-day.calendar-today:active {
+#uiGroup.bms-popup-background-dark .calendar .calendar-day.calendar-today:active {
     background-color: #536577 !important;
 }
 
-#uiGroup.bms-popup-background-transparent .calendar .calendar-day.calendar-today:focus {
+#uiGroup.bms-popup-background-dark .calendar .calendar-day.calendar-today:focus {
     box-shadow: inset 0 0 0 2px st-transparentize(st-mix(#5d7186, #ffffff, 60%), 0.2) !important;
 }
 
-#uiGroup.bms-popup-background-transparent .calendar .calendar-day.calendar-today:selected:focus {
+#uiGroup.bms-popup-background-dark .calendar .calendar-day.calendar-today:selected:focus {
     box-shadow: inset 0 0 0 2px st-transparentize(st-lighten(#5d7186, 30%), 0.2) !important;
 }
 
 /* -- Focus rings ------------------------------------------------------ */
 
 /* Cards the shell theme gives a 1px ring (section 4). */
-#uiGroup.bms-popup-background-transparent .events-button:focus,
-#uiGroup.bms-popup-background-transparent .world-clocks-button:focus,
-#uiGroup.bms-popup-background-transparent .weather-button:focus {
+#uiGroup.bms-popup-background-dark .events-button:focus,
+#uiGroup.bms-popup-background-dark .world-clocks-button:focus,
+#uiGroup.bms-popup-background-dark .weather-button:focus {
     box-shadow: inset 0 0 0 1px rgba(168, 184, 202, 0.60) !important;
 }
 
 /* Everything else keeps BMS's 2px ring, tinted slate. */
-#uiGroup.bms-popup-background-transparent .screenshot-ui-type-button:focus,
-#uiGroup.bms-popup-background-transparent .message-list-controls .message-list-clear-button:focus,
-#uiGroup.bms-popup-background-transparent .modal-dialog .button:focus,
-#uiGroup.bms-popup-background-transparent .modal-dialog .modal-dialog-button-box .modal-dialog-button:focus,
-#uiGroup.bms-popup-background-transparent .quick-settings .icon-button:focus,
-#uiGroup.bms-popup-background-transparent .quick-settings-system-item .button:focus,
-#uiGroup.bms-popup-background-transparent .quick-settings-system-item .icon-button:focus,
-#uiGroup.bms-popup-background-transparent .quick-settings-system-item .power-item:focus,
-#uiGroup.bms-popup-background-transparent .datemenu-today-button:focus,
-#uiGroup.bms-popup-background-transparent .calendar .calendar-day:focus,
-#uiGroup.bms-popup-background-transparent .calendar .calendar-day-heading:focus,
-#uiGroup.bms-popup-background-transparent .calendar .calendar-month-header .calendar-month-label:focus,
-#uiGroup.bms-popup-background-transparent .calendar .calendar-month-header .pager-button:focus,
-#uiGroup.bms-popup-background-transparent .calendar .calendar-day:selected:focus,
-#uiGroup.bms-popup-background-transparent .calendar .calendar-day:checked:focus,
-#uiGroup.bms-popup-background-transparent .quick-settings .quick-slider:focus,
-#uiGroup.bms-popup-background-transparent .quick-slider .slider-bin:focus,
-#uiGroup.bms-popup-background-transparent .quick-slider .icon-button:focus,
-#uiGroup.bms-popup-background-transparent .quick-slider .button:focus {
+#uiGroup.bms-popup-background-dark .screenshot-ui-type-button:focus,
+#uiGroup.bms-popup-background-dark .message-list-controls .message-list-clear-button:focus,
+#uiGroup.bms-popup-background-dark .modal-dialog .button:focus,
+#uiGroup.bms-popup-background-dark .modal-dialog .modal-dialog-button-box .modal-dialog-button:focus,
+#uiGroup.bms-popup-background-dark .quick-settings .icon-button:focus,
+#uiGroup.bms-popup-background-dark .quick-settings-system-item .button:focus,
+#uiGroup.bms-popup-background-dark .quick-settings-system-item .icon-button:focus,
+#uiGroup.bms-popup-background-dark .quick-settings-system-item .power-item:focus,
+#uiGroup.bms-popup-background-dark .datemenu-today-button:focus,
+#uiGroup.bms-popup-background-dark .calendar .calendar-day:focus,
+#uiGroup.bms-popup-background-dark .calendar .calendar-day-heading:focus,
+#uiGroup.bms-popup-background-dark .calendar .calendar-month-header .calendar-month-label:focus,
+#uiGroup.bms-popup-background-dark .calendar .calendar-month-header .pager-button:focus,
+#uiGroup.bms-popup-background-dark .calendar .calendar-day:selected:focus,
+#uiGroup.bms-popup-background-dark .calendar .calendar-day:checked:focus,
+#uiGroup.bms-popup-background-dark .quick-settings .quick-slider:focus,
+#uiGroup.bms-popup-background-dark .quick-slider .slider-bin:focus,
+#uiGroup.bms-popup-background-dark .quick-slider .icon-button:focus,
+#uiGroup.bms-popup-background-dark .quick-slider .button:focus {
     box-shadow: inset 0 0 0 2px st-transparentize(st-mix(#5d7186, rgba(255, 255, 255, 0.9), 60%), 0.2) !important;
 }
 
 /* -- On-screen keyboard (fixed GNOME blue in BMS) --------------------- */
 
-#uiGroup.bms-popup-background-transparent .keyboard-key:checked {
+#uiGroup.bms-popup-background-dark .keyboard-key:checked {
     box-shadow: inset 0 0 0 2px rgba(168, 184, 202, 0.60);
 }
 
-#uiGroup.bms-popup-background-transparent .keyboard-key.default-key:latched {
+#uiGroup.bms-popup-background-dark .keyboard-key.default-key:latched {
     background-color: #5d7186;
+}
+
+/* -- Graphite's shapes --------------------------------------------------
+   What BMS's dark style adds of its own since release 80, also when it's told
+   to keep the shell theme ("surface" instead of "background"): a hairline round
+   dialogs, a box round an open submenu, and pills where these cards had 18px. */
+
+#uiGroup.bms-popup-background-dark .modal-dialog,
+#uiGroup.bms-popup-background-dark .run-dialog,
+#uiGroup.bms-popup-surface-dark .modal-dialog,
+#uiGroup.bms-popup-surface-dark .run-dialog {
+    border: none;
+}
+
+#uiGroup.bms-popup-background-dark .popup-sub-menu > StBoxLayout,
+#uiGroup.bms-popup-surface-dark .popup-sub-menu > StBoxLayout,
+#uiGroup.bms-popup-background-dark .popup-menu-item:checked,
+#uiGroup.bms-popup-background-dark .popup-menu-item:open {
+    background-color: transparent !important;
+}
+
+#uiGroup.bms-popup-background-dark .popup-menu-item:checked:hover,
+#uiGroup.bms-popup-background-dark .popup-menu-item:open:hover {
+    background-color: rgba(255, 255, 255, 0.13) !important;
+}
+
+#uiGroup.bms-popup-background-dark .osd-window,
+#uiGroup.bms-popup-background-dark .resize-popup,
+#uiGroup.bms-popup-background-dark .workspace-switcher,
+#uiGroup.bms-popup-surface-dark .osd-window,
+#uiGroup.bms-popup-surface-dark .resize-popup,
+#uiGroup.bms-popup-surface-dark .workspace-switcher {
+    border-radius: 18px;
+}
+
+/* The dock's highlights, which the same release made stronger */
+
+#uiGroup #dash.dark-dash .overview-tile.focused .overview-icon,
+#uiGroup #dash.dark-dash .app-well-app.focused .overview-icon,
+#uiGroup #dash.dark-dash .dash-item-container .overview-tile:hover .overview-icon,
+#uiGroup #dash.dark-dash .dash-item-container .overview-tile:focus .overview-icon,
+#uiGroup #dash.dark-dash .dash-item-container .app-well-app:hover .overview-icon,
+#uiGroup #dash.dark-dash .dash-item-container .app-well-app:focus .overview-icon,
+#uiGroup #dash.dark-dash .dash-item-container .show-apps:hover .overview-icon,
+#uiGroup #dash.dark-dash .dash-item-container .show-apps:focus .overview-icon {
+    background-color: rgba(230, 230, 230, 0.08) !important;
+}
+
+#uiGroup #dash.dark-dash .dash-item-container .overview-tile:active .overview-icon,
+#uiGroup #dash.dark-dash .dash-item-container .overview-tile:focus:hover .overview-icon,
+#uiGroup #dash.dark-dash .dash-item-container .app-well-app:active .overview-icon,
+#uiGroup #dash.dark-dash .dash-item-container .app-well-app:focus:hover .overview-icon,
+#uiGroup #dash.dark-dash .dash-item-container .show-apps:active .overview-icon,
+#uiGroup #dash.dark-dash .dash-item-container .show-apps:focus:hover .overview-icon,
+#uiGroup #dash.dark-dash .dash-item-container .show-apps:checked .overview-icon {
+    background-color: rgba(230, 230, 230, 0.12) !important;
+}
+
+#uiGroup #dash.dark-dash .dash-item-container .show-apps:checked .overview-icon:hover {
+    background-color: rgba(230, 230, 230, 0.15) !important;
 }
