@@ -1,8 +1,9 @@
 # Graphite
 
 Neutral graphite-grey UI on light frosted glass, with a slate accent. The top bar
-and dock are clear glass that blends into the wallpaper. Made for Ubuntu 26.04 /
-GNOME 50.
+and dock are clear glass that blends into the wallpaper. The example profile of
+[linux-themer](https://github.com/mrhello291/linux-themer), which brings it along. Made for
+Ubuntu 26.04 / GNOME 50.
 
 ```console
 $ themer apply graphite
@@ -10,7 +11,7 @@ $ themer apply graphite
 
 Needs Ubuntu's `yaru-theme-gtk` and `gnome-shell-extensions` (both preinstalled).
 
-![Graphite on GNOME 50: Files, Text Editor and the terminal over the Graphite wallpaper, with the clear-glass dock and top bar](../../docs/images/graphite-desktop.webp)
+![Graphite on GNOME 50: Files, Text Editor and the terminal over the Graphite wallpaper, with the clear-glass dock and top bar](images/desktop.webp)
 
 ## The look
 
@@ -20,15 +21,15 @@ going black, and one accent, slate, used sparingly for what's on or selected.
 
 | Quick settings | Calendar and notifications |
 |---|---|
-| ![Quick settings: frosted panel, slate toggles for Wi-Fi and Dark Style](../../docs/images/graphite-quick-settings.webp) | ![The calendar and notifications: frosted cards, today in slate](../../docs/images/graphite-calendar.webp) |
+| ![Quick settings: frosted panel, slate toggles for Wi-Fi and Dark Style](images/quick-settings.webp) | ![The calendar and notifications: frosted cards, today in slate](images/calendar.webp) |
 | Borderless frosted cards; the toggles that are on turn slate, the rest stay glass. | The same cards and the same slate for today, set in Mona Sans. |
 
 | Overview | App grid |
 |---|---|
-| ![The overview: window previews over the blurred wallpaper](../../docs/images/graphite-overview.webp) | ![The app grid: Colloid's icons in grey, frosted folders](../../docs/images/graphite-app-grid.webp) |
+| ![The overview: window previews over the blurred wallpaper](images/overview.webp) | ![The app grid: Colloid's icons in grey, frosted folders](images/app-grid.webp) |
 | The wallpaper blurred light rather than dimmed, so the windows float on it. | Colloid's icons with grey folders; apps it lacks get Graphite's own icons. |
 
-![The lock screen: a large thin clock over the blurred wallpaper](../../docs/images/graphite-lock-screen.webp)
+![The lock screen: a large thin clock over the blurred wallpaper](images/lock-screen.webp)
 
 **Lock screen.** A large, thin clock over the wallpaper, blurred (GNOME 50 has no
 separate lock picture), and a small frosted pill to unlock.
@@ -87,6 +88,12 @@ flowchart TB
 - **The glass depends on the wallpaper.** The top bar and dock are clear, so the
   wallpaper is part of the look; `themer pick wallpaper yours` keeps your own if you
   prefer.
+
+## Menus have no gradient
+
+Graphite's menus are one flat colour. Blur My Shell makes a menu's background
+transparent, but that only clears its colour. A gradient stays, and what was left of it
+faded the glass to near-black at the lower end. The top bar had the same problem once.
 
 ## Accent over Blur My Shell
 

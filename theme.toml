@@ -3,11 +3,12 @@
 
 [theme]
 name = "Graphite"
+id = "graphite"
 version = "1.0.0"
 description = "Neutral graphite shell and apps on light frosted glass, slate accent"
 gnome-shell = ["50"]
 license = "GPL-3.0-or-later"
-homepage = "https://github.com/mrhello291/linux-themer"
+homepage = "https://github.com/mrhello291/graphite"
 
 # Shipped by Ubuntu, not by this profile.
 [requires]
